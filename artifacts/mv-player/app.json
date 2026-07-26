@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "MV Player",
+    "slug": "mv-player",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon_2.png",
+    "scheme": "mv-player",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050505"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Acesso à galeria para reproduzir vídeos e música.",
+        "NSMicrophoneUsageDescription": "Acesso ao microfone necessário para funcionalidades de áudio.",
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.WAKE_LOCK"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon_2.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Acesso à galeria para reproduzir música e vídeos.",
+          "savePhotosPermission": "Guardar ficheiros de media.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-brightness",
+        {
+          "locationWhenInUsePermission": "Ajuste do brilho durante a reprodução de vídeo."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

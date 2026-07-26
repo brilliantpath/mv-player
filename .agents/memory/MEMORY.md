@@ -1,0 +1,1 @@
+- [MV Player architecture](mv-player-arch.md) — Expo mobile app: MediaLibrary/Player/Playlist contexts, AMOLED dark forced, expo-av ^16.0.8 required
